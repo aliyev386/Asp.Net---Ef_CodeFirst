@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.13.35825.156 d17.13
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Asp.net_EF-CodeFirst", "Asp.net_EF-CodeFirst\Asp.net_EF-CodeFirst.csproj", "{CD49DFC5-ED9C-40A0-8A60-B2479BF67CDA}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{CD49DFC5-ED9C-40A0-8A60-B2479BF67CDA}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{CD49DFC5-ED9C-40A0-8A60-B2479BF67CDA}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{CD49DFC5-ED9C-40A0-8A60-B2479BF67CDA}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{CD49DFC5-ED9C-40A0-8A60-B2479BF67CDA}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {4F0A7B02-2CA3-42C3-960C-A8A1662A6D2F}
+	EndGlobalSection
+EndGlobal
